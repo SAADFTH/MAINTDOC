@@ -1,0 +1,33 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: maintidoc-db
+    environment:
+      POSTGRES_USER: maintidoc
+      POSTGRES_PASSWORD: maintidoc
+      POSTGRES_DB: maintidoc
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  # Facultatif : si Ollama est déjà installé sur ta machine, supprime ce service.
+  ollama:
+    image: ollama/ollama:latest
+    container_name: maintidoc-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama:/root/.ollama
+    # GPU NVIDIA : décommente
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: all
+    #           capabilities: [gpu]
+
+volumes:
+  pgdata:
+  ollama:

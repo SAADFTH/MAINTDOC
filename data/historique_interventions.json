@@ -1,0 +1,6 @@
+[
+  {"id": "INT-2026-0412", "equipement": "Pantographe", "rame": "TRAM-105", "date": "2026-11-20", "symptome": "Voyant orange intermittent sur le panneau de commande", "action": "Contrôle de la pression pneumatique, nettoyage du capteur de fin de course", "technicien": "A. Benali", "statut": "clos"},
+  {"id": "INT-2026-0398", "equipement": "Pantographe", "rame": "TRAM-105", "date": "2026-11-03", "symptome": "Montée lente du pantographe", "action": "Remplacement du filtre à air du circuit pneumatique", "technicien": "S. Idrissi", "statut": "clos"},
+  {"id": "INT-2026-0377", "equipement": "Porte voyageurs", "rame": "TRAM-105", "date": "2026-10-15", "symptome": "Porte 3 ne se verrouille pas", "action": "Réglage du capteur de verrouillage", "technicien": "A. Benali", "statut": "clos"},
+  {"id": "INT-2026-0360", "equipement": "Frein de service", "rame": "TRAM-112", "date": "2026-10-02", "symptome": "Voyant frein orange au démarrage", "action": "Purge du circuit, contrôle des plaquettes", "technicien": "Y. Alaoui", "statut": "clos"}
+]
